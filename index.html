@@ -62,7 +62,7 @@ h1,h2,h3,p {margin:0}
 h1,h2 {color:var(--heading); font:400 34px/1.18 var(--serif); letter-spacing:-.025em}
 .layout {display:grid; grid-template-columns:224px minmax(0,1fr); gap:clamp(42px,5.3vw,70px); align-items:start; padding-top:45px}
 .profile {position:sticky; top:102px}
-.portrait {display:block; width:128px; max-width:100%; height:auto; aspect-ratio:1 / 1; object-fit:cover; object-position:50% 35%; border-radius:50%; background:var(--wash)}
+.portrait {display:block; width:180px; max-width:100%; height:auto; padding:4px; border-radius:50%; border:1px solid var(--line)}
 .identity {margin-top:14px; text-align:left}
 h1 {font-size:27px}
 .position {font-size:15px; line-height:1.6; margin-top:8px; color:var(--text)}
@@ -131,7 +131,7 @@ footer p+p {margin-top:6px}
 @media(max-width:980px) {
   .wrap {width:calc(100% - 56px)}
   .layout {grid-template-columns:201px minmax(0,1fr); gap:35px}
-  .portrait {width:120px}
+  .portrait {width:166px}
   h1 {font-size:27px}
   h2 {font-size:32px}
   .position {font-size:14.5px}
@@ -153,7 +153,7 @@ footer p+p {margin-top:6px}
   .content {display:contents}
   main section {grid-column:1/-1; margin-top:12px}
   #projects {margin-top:0}
-  .portrait {width:112px}
+  .portrait {width:154px}
   .identity {margin-top:12px}
   .position {margin-top:7px}
   .contacts {margin-top:13px; gap:2px}
@@ -168,7 +168,7 @@ footer p+p {margin-top:6px}
   .tools {margin:0}
   .layout,.content {display:block}
   .layout {padding-top:24px}
-  .portrait {width:104px}
+  .portrait {width:138px}
   .identity {margin-top:13px}
   h1 {font-size:26px}
   h2 {font-size:29px}
@@ -255,7 +255,7 @@ footer p+p {margin-top:6px}
       <p class="position">Assistant Professor <span>Nanjing Forestry University</span></p>
     </div>
     <div class="contacts">
-      <a href="mailto:kp.wang@njfu.edu.cn"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>kp.wang@njfu.edu.cn</a>
+      <a href="mailto:kp.wang@foxmail.com"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>kp.wang@foxmail.com</a>
       <a href="https://scholar.google.com/citations?user=41T-jN8AAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
       <a href="https://github.com/Angknpng"><svg class="icon" aria-hidden="true"><use href="#git"/></svg>GitHub</a>
       <a href="/imgs/Wechat.jpg"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg>WeChat</a>
@@ -266,7 +266,7 @@ footer p+p {margin-top:6px}
       <div class="bio">
         <h2>About</h2>
         <p class="lead">My research focuses on computer vision and multimodal perception, with particular interests in visual saliency and scene understanding.</p>
-        <p class="background">I received my Ph.D. in Computer Science and Technology from Anhui University, supervised by <a href="https://scholar.google.com.hk/citations?user=0qaDapcAAAAJ&amp;hl=zh-CN">Bin Luo</a> with guidance from <a href="https://chenglongli.cn/">Chenglong Li</a> and Zhengzheng Tu. With funding from the China Scholarship Council, I also worked with <a href="https://profiles.uts.edu.au/XiaoJun.Chang">Xiaojun Chang</a>.</p>
+        <p class="background">I earned my Ph.D. in Computer Science and Technology at Anhui University under the supervision of <a href="https://scholar.google.com.hk/citations?user=0qaDapcAAAAJ&amp;hl=zh-CN">Bin Luo</a>, with guidance from <a href="https://chenglongli.cn/">Chenglong Li</a> and Zhengzheng Tu. During my doctoral studies, I corresponded with <a href="https://profiles.uts.edu.au/XiaoJun.Chang">Xiaojun Chang</a> and was awarded a scholarship by the China Scholarship Council (CSC).</p>
       </div>
       <a class="resource" href="https://github.com/Angknpng/Awesome-Unaligned-RGBT-SOD">
         <svg class="icon" aria-hidden="true"><use href="#books"/></svg><span>Unaligned RGB-T SOD<small>My collection of papers, code and benchmarks</small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
@@ -294,7 +294,7 @@ footer p+p {margin-top:6px}
         <p class="authors"><strong>Kunpeng Wang</strong>, Shuo Zhang, Qiao Lin Ye</p>
         <div class="actions">
           <a href="https://arxiv.org/pdf/2612.28143"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Paper</a>
-          <a href="https://github.com/Angknpng/ATR"><svg class="icon" aria-hidden="true"><use href="#git"/></svg>Project</a>
+          <a href="https://github.com/Angknpng/ATR"><svg class="icon" aria-hidden="true"><use href="#git"/></svg>Code</a>
         </div>
       </div>
     </article>
@@ -418,34 +418,34 @@ footer p+p {margin-top:6px}
   </section>
 
   <section id="projects">
-    <h2>Research projects and funding</h2>
+    <h2>Research projects</h2>
     <ul class="records">
       <li>
         <span class="date">Jan 2025 – Dec 2026</span>
         <span class="entry">CAST Young Talent Support Program – Doctoral Student Special Project</span>
-        <span class="project-role">Recipient</span>
+        <span class="project-role">Research lead</span>
       </li>
       <li>
         <span class="date">Mar 2025 – Mar 2027</span>
         <span class="entry">Anhui Provincial Graduate Education Quality Project</span>
-        <span class="project-role">Principal investigator</span>
+        <span class="project-role">Research lead</span>
       </li>
       <li>
         <span class="date">Dec 2023 – Mar 2025</span>
         <span class="entry">Outstanding Doctoral Dissertation Development Program</span>
-        <span class="project-role">Principal investigator</span>
+        <span class="project-role">Research lead</span>
       </li>
       <li>
         <span class="date">Dec 2021 – Apr 2023</span>
         <span class="entry">Outstanding Master's Dissertation Development Program</span>
-        <span class="project-role">Principal investigator</span>
+        <span class="project-role">Research lead</span>
       </li>
     </ul>
   </section>
   <section id="honors">
     <h2>Selected honors</h2>
     <ul class="records">
-      <li><span class="date">May 2024</span><span class="entry">Joint Ph.D. Scholarship, China Scholarship Council</span></li>
+      <li><span class="date">May 2024</span><span class="entry">Joint Ph.D. Scholarship, China Scholarship Council (CSC)</span></li>
       <li><span class="date">Dec 2021</span><span class="entry">Academic Rising Star, Anhui Key Laboratory of Multimodal Cognition</span></li>
     </ul>
   </section>
