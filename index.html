@@ -98,7 +98,6 @@ article {display:grid; grid-template-columns:26% minmax(0,1fr); align-items:cent
 .figure {position:relative; display:grid; place-items:center; width:100%; aspect-ratio:2 / 1; border-radius:6px; overflow:hidden; background:white; box-shadow:inset 0 0 0 1px var(--line)}
 .figure img {position:absolute; inset:0; width:100%; height:100%; object-fit:contain; padding:6px}
 .figure svg {width:100%; display:block}
-.figure:hover {box-shadow:inset 0 0 0 1px var(--accent)}
 .venue {font-size:13.5px; font-weight:600; color:var(--accent); letter-spacing:.015em}
 .venue span {color:var(--muted); margin-left:10px; padding-left:11px; font-weight:500; border-left:1px solid var(--line)}
 h3 {font-size:18.5px; line-height:1.4; letter-spacing:-.2px; margin:4px 0 6px; font-weight:600; text-wrap:pretty}
@@ -265,8 +264,9 @@ footer p+p {margin-top:6px}
     <div class="intro">
       <div class="bio">
         <h2>About</h2>
-        <p class="lead">My research focuses on computer vision and multimodal perception, with particular interests in visual saliency and scene understanding.</p>
+        <p class="lead">My research focuses on computer vision and multimodal perception, with particular interests in RGB-T vision, visual saliency, and scene understanding.</p>
         <p class="background">I earned my Ph.D. in Computer Science and Technology at Anhui University under the supervision of <a href="https://scholar.google.com.hk/citations?user=0qaDapcAAAAJ&amp;hl=zh-CN">Bin Luo</a>, with guidance from <a href="https://chenglongli.cn/">Chenglong Li</a> and Zhengzheng Tu. During my doctoral studies, I was awarded a scholarship by the China Scholarship Council (CSC) and advised by <a href="https://profiles.uts.edu.au/XiaoJun.Chang">Xiaojun Chang</a>.</p>
+        <p>I regularly serve as a reviewer for CVPR, AAAI, ACM Multimedia, IEEE TIP, and IEEE TMM.</p>
       </div>
       <a class="resource" href="https://github.com/Angknpng/Awesome-Unaligned-RGBT-SOD">
         <svg class="icon" aria-hidden="true"><use href="#books"/></svg><span>Unaligned RGB-T SOD<small>My collection of papers, code and benchmarks</small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
@@ -285,9 +285,9 @@ footer p+p {margin-top:6px}
     </div>
 
     <article data-type="conference">
-      <a class="figure" href="https://github.com/Angknpng/ATR/raw/main/assets/framework.svg" aria-label="View full figure for ATR">
+      <div class="figure">
         <img src="https://github.com/Angknpng/ATR/raw/main/assets/framework.svg" alt="ATR overview" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">AAAI 2027<span>ATR</span></p>
         <h3><a href="https://arxiv.org/pdf/2612.28143">Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection</a></h3>
@@ -300,9 +300,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="conference">
-      <a class="figure" href="/imgs/CMoE.png" aria-label="View full figure for CMoE">
+      <div class="figure">
         <img src="/imgs/CMoE.png" alt="CMoE overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">AAAI 2026<span>CMoE</span></p>
         <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/37959">Taming Cascaded Mixture-of-Experts for Modality-missing Multi-modal Salient Object Detection</a></h3>
@@ -315,9 +315,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="conference">
-      <a class="figure" href="/imgs/PCNet.png" aria-label="View full figure for PCNet">
+      <div class="figure">
         <img src="/imgs/PCNet.png" alt="PCNet overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">AAAI 2025<span>PCNet</span></p>
         <h3><a href="https://arxiv.org/pdf/2412.14576">Alignment-Free RGB-T Salient Object Detection: A Large-scale Dataset and Progressive Correlation Network</a></h3>
@@ -330,9 +330,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="journal">
-      <a class="figure" href="/imgs/UniSOD.png" aria-label="View full figure for UniSOD">
+      <div class="figure">
         <img src="/imgs/UniSOD.png" alt="UniSOD overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">IEEE TCSVT 2025<span>UniSOD</span></p>
         <h3><a href="https://arxiv.org/pdf/2311.16835">Unified-modal Salient Object Detection via Adaptive Prompt Learning</a></h3>
@@ -345,9 +345,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="journal">
-      <a class="figure" href="/imgs/SACNet.png" aria-label="View full figure for SACNet">
+      <div class="figure">
         <img src="/imgs/SACNet.png" alt="SACNet overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">IEEE TMM 2024<span>SACNet</span></p>
         <h3><a href="https://arxiv.org/pdf/2406.00917">Alignment-Free RGBT Salient Object Detection: Semantics-guided Asymmetric Correlation Network and A Unified Benchmark</a></h3>
@@ -360,9 +360,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="journal">
-      <a class="figure" href="/imgs/LAFB.png" aria-label="View full figure for LAFB">
+      <div class="figure">
         <img src="/imgs/LAFB.png" alt="LAFB overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">IEEE TCSVT 2024<span>LAFB</span></p>
         <h3><a href="https://arxiv.org/pdf/2406.01127">Learning Adaptive Fusion Bank for Multi-modal Salient Object Detection</a></h3>
@@ -375,9 +375,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="conference">
-      <a class="figure" href="/imgs/PRCV24.png" aria-label="View full figure for BAFNet">
+      <div class="figure">
         <img src="/imgs/PRCV24.png" alt="BAFNet overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">PRCV 2024<span>BAFNet</span></p>
         <h3><a href="https://link.springer.com/chapter/10.1007/978-981-97-8685-5_3">Bidirectional Alternating Fusion Network for RGB-T Salient Object Detection</a></h3>
@@ -389,9 +389,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="journal">
-      <a class="figure" href="/imgs/EAAI23.png" aria-label="View full figure for ALCG">
+      <div class="figure">
         <img src="/imgs/EAAI23.png" alt="ALCG overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">EAAI 2023<span>ALCG</span></p>
         <h3><a href="https://napier-repository.worktribe.com/preview/3030989/Multimodal_Salient_Object_Detection_via_Adversarial_Learning_with_Collaborative_Generator.pdf">Multimodal salient object detection via adversarial learning with collaborative generator</a></h3>
@@ -403,9 +403,9 @@ footer p+p {margin-top:6px}
     </article>
 
     <article data-type="preprint">
-      <a class="figure" href="/imgs/Sammese.png" aria-label="View full figure for Sammese">
+      <div class="figure">
         <img src="/imgs/Sammese.png" alt="Sammese overview" loading="lazy" decoding="async">
-      </a>
+      </div>
       <div>
         <p class="venue">Under review<span>Preprint</span></p>
         <h3><a href="https://arxiv.org/pdf/2408.15063">Adapting Segment Anything Model to Multi-modal Salient Object Detection with Semantic Feature Fusion Guidance</a></h3>
@@ -480,10 +480,10 @@ footer p+p {margin-top:6px}
 <script>
 document.querySelectorAll('.figure img').forEach(image => {
   function fallback() {
-    const link = image.parentElement;
-    link.textContent = image.alt + ' ↗';
-    link.style.background = 'var(--soft)';
-    link.style.fontSize = '13px';
+    const frame = image.parentElement;
+    frame.textContent = image.alt;
+    frame.style.background = 'var(--soft)';
+    frame.style.fontSize = '13px';
   }
   if (image.complete && !image.naturalWidth) fallback();
   else image.addEventListener('error', fallback, {once:true});
