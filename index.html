@@ -73,13 +73,13 @@ h1 {font-size:27px}
 .bio {font-size:16.5px; line-height:1.67; color:var(--text)}
 .bio p {margin-top:13px}
 .bio a {white-space:nowrap}
-.bio a,.position a {
+.bio a,.position a,.news a {
   text-decoration:underline;
   text-decoration-thickness:1px;
   text-decoration-color:color-mix(in srgb, currentColor 35%, transparent);
   text-underline-offset:3px;
 }
-.bio a:hover,.bio a:focus-visible,.position a:hover,.position a:focus-visible {text-decoration-color:currentColor}
+.bio a:hover,.bio a:focus-visible,.position a:hover,.position a:focus-visible,.news a:hover,.news a:focus-visible {text-decoration-color:currentColor}
 .actions a {gap:7px; min-height:30px}
 .resource {margin-top:21px; padding:13px 17px; gap:12px; border-radius:6px; background:var(--soft); font-size:15px}
 .resource:hover {text-decoration:none; background:var(--hover)}
@@ -109,6 +109,9 @@ strong {font-weight:600}
 #projects {margin-top:30px}
 .records {margin:19px 0 0; padding:0; list-style:none}
 .records li {padding:10px 0; display:grid; grid-template-columns:minmax(max-content,142px) 1fr; gap:12px; align-items:baseline; line-height:1.55}
+.news {margin-top:10px}
+.news li {grid-template-columns:84px 1fr; padding:6px 0}
+.news .date {color:var(--accent); font-weight:500}
 .entry {font-weight:500; color:var(--ink)}
 .date {white-space:nowrap}
 .date {color:var(--muted); font-size:14px; font-variant-numeric:tabular-nums}
@@ -208,7 +211,7 @@ footer p+p {margin-top:6px}
 }
 @media(max-width:335px) {
   .contacts {font-size:12px; column-gap:8px}
-  nav {font-size:12px}
+  nav {gap:4px; font-size:12px}
 }
 @media print {
   :root {--heading:black!important; --paper:white!important; --ink:black!important; --text:#222!important; --muted:#444!important; --link:#18181b!important; --accent:#844009!important; --soft:#f4f4f5!important}
@@ -235,6 +238,7 @@ footer p+p {margin-top:6px}
 <header>
   <nav id="site-nav" class="wrap" aria-label="Main">
     <a href="#about">About</a>
+    <a href="#news">News</a>
     <a href="#publications">Publications</a>
     <a href="#projects">Projects</a>
     <a href="#honors">Honors</a>
@@ -272,6 +276,21 @@ footer p+p {margin-top:6px}
         <svg class="icon" aria-hidden="true"><use href="#books"/></svg><span>Unaligned RGB-T SOD<small>My collection of papers, code and benchmarks</small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
       </a>
     </div>
+
+  <section id="news" aria-labelledby="news-heading">
+    <h2 id="news-heading">News</h2>
+    <ul class="records news">
+      <!-- Add new items first. Use YYYY-MM for datetime. -->
+      <li>
+        <time class="date" datetime="2026-12">Dec 2026</time>
+        <span>Our paper <a href="https://arxiv.org/pdf/2612.28143">Seek Before Fusion</a> (ATR) was accepted for presentation at AAAI 2027.</span>
+      </li>
+      <li>
+        <time class="date" datetime="2026-11">Nov 2026</time>
+        <span>Our <a href="https://arxiv.org/pdf/2406.01127">LAFB</a> paper (IEEE TCSVT 2024) was recognized as an ESI Highly Cited Paper.</span>
+      </li>
+    </ul>
+  </section>
 
   <section id="publications" aria-labelledby="pub-heading">
     <div class="row">
