@@ -73,13 +73,13 @@ h1 {font-size:27px}
 .bio {font-size:16.5px; line-height:1.67; color:var(--text)}
 .bio p {margin-top:13px}
 .bio a {white-space:nowrap}
-.bio a,.position a,.news a {
+.bio a,.position a {
   text-decoration:underline;
   text-decoration-thickness:1px;
   text-decoration-color:color-mix(in srgb, currentColor 35%, transparent);
   text-underline-offset:3px;
 }
-.bio a:hover,.bio a:focus-visible,.position a:hover,.position a:focus-visible,.news a:hover,.news a:focus-visible {text-decoration-color:currentColor}
+.bio a:hover,.bio a:focus-visible,.position a:hover,.position a:focus-visible {text-decoration-color:currentColor}
 .actions a {gap:7px; min-height:30px}
 .resource {margin-top:21px; padding:13px 17px; gap:12px; border-radius:6px; background:var(--soft); font-size:15px}
 .resource:hover {text-decoration:none; background:var(--hover)}
@@ -100,6 +100,7 @@ article {display:grid; grid-template-columns:26% minmax(0,1fr); align-items:cent
 .figure svg {width:100%; display:block}
 .venue {font-size:13.5px; font-weight:600; color:var(--accent); letter-spacing:.015em}
 .venue span {color:var(--muted); margin-left:10px; padding-left:11px; font-weight:500; border-left:1px solid var(--line)}
+.citation {display:inline-block; margin-left:12px; padding:2px 8px; border-radius:5px; background:var(--tint); color:var(--accent); font-size:12px; line-height:1.5; letter-spacing:normal; white-space:nowrap}
 h3 {font-size:18.5px; line-height:1.4; letter-spacing:-.2px; margin:4px 0 6px; font-weight:600; text-wrap:pretty}
 h3 a,strong {color:var(--ink)}
 .authors {font-size:14.5px; color:var(--muted); line-height:1.55}
@@ -187,6 +188,7 @@ footer p+p {margin-top:6px}
   article::after {content:""; display:block; clear:both}
   .figure {float:right; width:29%; margin:3px 0 8px 13px}
   .figure img {padding:3px}
+  .citation {display:table; margin:5px 0 0}
   h3 {font-size:17px; line-height:1.43; margin:6px 0}
   .authors {font-size:14px}
   .actions {margin-top:8px}
@@ -283,11 +285,11 @@ footer p+p {margin-top:6px}
       <!-- Add new items first. Use YYYY-MM for datetime. -->
       <li>
         <time class="date" datetime="2026-12">Dec 2026</time>
-        <span>Our paper <a href="https://arxiv.org/pdf/2612.28143">Seek Before Fusion</a> (ATR) was accepted for presentation at AAAI 2027.</span>
+        <span>Our paper Seek Before Fusion (ATR) was accepted for presentation at AAAI 2027.</span>
       </li>
       <li>
         <time class="date" datetime="2026-11">Nov 2026</time>
-        <span>Our <a href="https://arxiv.org/pdf/2406.01127">LAFB</a> paper (IEEE TCSVT 2024) was recognized as an ESI Highly Cited Paper.</span>
+        <span>Our LAFB paper (IEEE TCSVT 2024) was recognized as an ESI Highly Cited Paper.</span>
       </li>
     </ul>
   </section>
@@ -383,7 +385,7 @@ footer p+p {margin-top:6px}
         <img src="/imgs/LAFB.png" alt="LAFB overview" loading="lazy" decoding="async">
       </div>
       <div>
-        <p class="venue">IEEE TCSVT 2024<span>LAFB</span></p>
+        <p class="venue">IEEE TCSVT 2024<span>LAFB</span><small class="citation">ESI Highly Cited Paper</small></p>
         <h3><a href="https://arxiv.org/pdf/2406.01127">Learning Adaptive Fusion Bank for Multi-modal Salient Object Detection</a></h3>
         <p class="authors"><strong>Kunpeng Wang</strong>, Zhengzheng Tu, Chenglong Li, Cheng Zhang, Bin Luo</p>
         <div class="actions">
